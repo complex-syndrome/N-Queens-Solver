@@ -1,0 +1,30 @@
+[project]
+name = "coursework"
+version = "0.1.0"
+description = "N-Queen Solver Agent"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "adjusttext>=1.3.0",
+    "alive-progress>=3.3.0",
+    "matplotlib>=3.10.7",
+    "pyautogui>=0.9.54",
+    "pygame>=2.6.1",
+    "pygetwindow>=0.0.9",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.4.2",
+    "ruff>=0.14.3",
+]
+
+[tool.ruff]
+lint.extend-select = [
+    "PTH", "UP", "RUF", "FIX", "ISC", 
+    "INT", "ICN", "PIE", "RET", "SLF", 
+    "SIM", "TID", "TD", "TC", "FLY", 
+    "I", "N", "PERF", "E", "W"
+    # "T20", "DOC", "ANN"
+]
+# lint.ignore = ["T201"]
